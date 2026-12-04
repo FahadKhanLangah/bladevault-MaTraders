@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { ShoppingCart, Star, X } from "lucide-react";
 import Image from "next/image";
-import { categoryLabel, discountPercent, formatPkr } from "@/data/products";
+import { categoryLabel, discountPercent, formatUsd } from "@/data/products";
 import { useStore } from "@/components/store-provider";
 
 function Stars({ value }: { value: number }) {
@@ -130,9 +130,9 @@ export function ProductGrid() {
                     {categoryLabel[product.category]}
                   </p>
                   <div className="mt-3 flex items-baseline gap-2">
-                    <span className="text-lg font-semibold text-white">{formatPkr(product.price)}</span>
+                    <span className="text-lg font-semibold text-white">{formatUsd(product.price)}</span>
                     <span className="text-sm text-zinc-500 line-through">
-                      {formatPkr(product.originalPrice)}
+                      {formatUsd(product.originalPrice)}
                     </span>
                   </div>
                   <button

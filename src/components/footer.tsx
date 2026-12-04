@@ -8,15 +8,6 @@ import { useStore } from "@/components/store-provider";
 import { FaBeer } from "react-icons/fa";
 
 export function Footer() {
-  const { subscribe, subscribed } = useStore();
-  const [email, setEmail] = useState("");
-
-  function onSubmit(event: FormEvent) {
-    event.preventDefault();
-    subscribe(email);
-    if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) setEmail("");
-  }
-
   return (
     <footer
       id="contact"
@@ -44,7 +35,7 @@ export function Footer() {
 
         <div>
           <h2 className="text-sm font-semibold text-white">Follow us</h2>
-          <div className="mt-4 flex gap-2">
+          {/* <div className="mt-4 flex gap-2">
             {[
               {
                 label: "Facebook",
@@ -84,7 +75,7 @@ export function Footer() {
                 <path d="M14.7 10.3 22.4 1.5h-1.8l-6.7 7.6L8.4 1.5H1.6l8.1 11.5L1.6 22.5h1.8l7.1-8.1 5.7 8.1h6.8l-8.3-12.2Zm-2.5 2.9-0.8-1.2-6.5-9.3h2.8l5.3 7.5.8 1.2 6.8 9.7h-2.8l-5.6-8Z" />
               </svg>
             </a>
-          </div>
+          </div> */}
           <p className="mt-5 text-sm text-zinc-400">
             Contact Email
             <a
